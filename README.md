@@ -1,26 +1,64 @@
 # Project C
 
-คอลเลกชันโปรแกรมภาษา C ที่รวบรวมไว้เพื่อฝึกทักษะพื้นฐานของการเขียนโปรแกรม เช่น ตัวแปร, คำสั่งควบคุมการทำงาน, อาร์เรย์, ฟังก์ชันพื้นฐาน และงานฝึกหัดต่าง ๆ
+คอลเลกชันโปรแกรมภาษา C ที่รวบรวมไว้เพื่อฝึกทักษะพื้นฐานของการเขียนโปรแกรม โดยแบ่งเป็นหมวดหมู่ตามหัวข้อหลัก เช่น พื้นฐาน, Struct, Pointer, Special Test และ System Calls & File I/O
 
-## 📂 รายการโปรแกรม
+## 📂 หมวดหมู่โปรแกรม
 
-| ชื่อไฟล์ | คำอธิบายเพิ่มเติม |
-| :--- | :--- |
-| [3 layer right-angled triangle.c](3%20layer%20right-angled%20triangle.c) | โปรแกรมแสดงข้อความทักทายและพิมพ์รูปสามเหลี่ยมดาวแบบเพิ่มชั้นขึ้นเรื่อย ๆ โดยใช้ลูปในการสร้างรูปทรง |
-| [array 2D.c](array%202D.c) | โปรแกรมรับคะแนนของนักเรียน 2 คน ที่เรียน 3 วิชา โดยใช้อาร์เรย์ 2 มิติเก็บข้อมูลและแสดงผลในรูปแบบตาราง |
-| [CaesarCipherTool.C](CaesarCipherTool.C) | โปรแกรมสำหรับเข้ารหัสข้อความด้วยวิธี Caesar Cipher โดยเลื่อนตัวอักษรตามค่าที่กำหนด และแสดงขั้นตอนการเปลี่ยนแปลงของแต่ละตัวอักษร |
-| [Ex-Array.c](Ex-Array.c) | โปรแกรมฝึกใช้อาร์เรย์ 2 มิติ เพื่อรับชื่อวิชาและคะแนนนักเรียน แล้วแสดงผลลัพธ์ออกมาในรูปแบบตาราง |
-| [Homework_1.c](Homework_1.c) | โปรแกรมตัวอย่างพื้นฐานสำหรับแสดงข้อความ "Hello, World!" และชื่อของผู้เขียน |
-| [Homework_2.c](Homework_2.c) | โปรแกรมรับข้อมูลจากผู้ใช้คือชื่อและอายุ แล้วแสดงผลข้อมูลที่ป้อนเข้าไป |
-| [Homework_3.c](Homework_3.c) | โปรแกรมคำนวณพื้นที่จากความกว้างและความสูง โดยอาศัยสูตรพื้นที่ = กว้าง × ยาว |
-| [Homework_4.c](Homework_4.c) | โปรแกรมคำนวณค่าดัชนีมวลกาย (BMI) จากน้ำหนักและส่วนสูง แล้วแสดงผลว่าอยู่ในเกณฑ์ปกติหรือไม่ |
-| [Homework_5.c](Homework_5.c) | โปรแกรมคำนวณค่าเฉลี่ยจากตัวเลข 3 ตัวที่ผู้ใช้ป้อนเข้าไป |
-| [Homework_6.c](Homework_6.c) | โปรแกรมรับคะแนนจากผู้ใช้และตรวจสอบว่าเกณฑ์ผ่านหรือไม่ผ่านตามค่า 50 คะแนน |
-| [Homework_7.c](Homework_7.c) | โปรแกรมให้คะแนนเกรดตามช่วงคะแนน A, B, C, D, F |
-| [Homework_8.c](Homework_8.c) | โปรแกรมรับตัวเลขจากผู้ใช้และพยายามตรวจสอบว่าเป็นเลขคู่หรือเลขคี่ โดยใช้คำสั่งเงื่อนไข |
-| [pyramid.c](pyramid.c) | โปรแกรมแสดงรูปปิรามิดดาวที่มีช่องว่างและดาวเรียงตัวอย่างสวยงาม |
-| [String.c](String.c) | โปรแกรมรับชื่อผู้เรียน 3 คน แล้วแสดงคำทักทายแบบต่าง ๆ ต่อหน้าผู้ใช้ |
-| [test.c](test.c) | ไฟล์ทดสอบพื้นฐานสำหรับทดลองแสดงผลข้อความด้วยคำสั่ง printf |
+### 1. Basic Practice
+โปรแกรมพื้นฐานสำหรับฝึกการใช้คำสั่งพื้นฐานของภาษา C
+
+- [3 layer right-angled triangle.c](Basic%20Practice/3%20layer%20right-angled%20triangle.c)
+- [array 2D.c](Basic%20Practice/array%202D.c)
+- [CaesarCipherTool.C](Basic%20Practice/CaesarCipherTool.C)
+- [Ex-Array.c](Basic%20Practice/Ex-Array.c)
+- [Homework_1.c](Basic%20Practice/Homework_1.c)
+- [Homework_2.c](Basic%20Practice/Homework_2.c)
+- [Homework_3.c](Basic%20Practice/Homework_3.c)
+- [Homework_4.c](Basic%20Practice/Homework_4.c)
+- [Homework_5.c](Basic%20Practice/Homework_5.c)
+- [Homework_6.c](Basic%20Practice/Homework_6.c)
+- [Homework_7.c](Basic%20Practice/Homework_7.c)
+- [Homework_8.c](Basic%20Practice/Homework_8.c)
+- [pyramid.c](Basic%20Practice/pyramid.c)
+- [String.c](Basic%20Practice/String.c)
+- [test.c](Basic%20Practice/test.c)
+
+### 2. Custom Data Types & Structs
+โปรแกรมฝึกใช้ struct และโครงสร้างข้อมูลแบบกำหนดเอง
+
+- [questChain.c](Custom%20Data%20Types%20&%20Structs/questChain.c)
+- [storageSystemBag.c](Custom%20Data%20Types%20&%20Structs/storageSystemBag.c)
+
+### 3. Pointers & Memory Management
+โปรแกรมฝึกใช้ pointer, arrays, dynamic memory allocation และการจัดการหน่วยความจำ
+
+- [array.c](Pointers%20&%20Memory%20Management/array.c)
+- [example1.c](Pointers%20&%20Memory%20Management/example1.c)
+- [example2.c](Pointers%20&%20Memory%20Management/example2.c)
+- [example3.c](Pointers%20&%20Memory%20Management/example3.c)
+- [pointer.c](Pointers%20&%20Memory%20Management/pointer.c)
+- [RFIDreader.c](Pointers%20&%20Memory%20Management/RFIDreader.c)
+- [TaxCalculationEngine.c](Pointers%20&%20Memory%20Management/TaxCalculationEngine.c)
+- [the_cipher_architect.c](Pointers%20&%20Memory%20Management/the_cipher_architect.c)
+- [the_dynamic_load_balancer.c](Pointers%20&%20Memory%20Management/the_dynamic_load_balancer.c)
+- [training_camp.c](Pointers%20&%20Memory%20Management/training_camp.c)
+- [weightRecordingSystem.c](Pointers%20&%20Memory%20Management/weightRecordingSystem.c)
+- [test.c](Pointers%20&%20Memory%20Management/test.c)
+
+### 4. Special Test
+งานฝึกแบบทดสอบหรือโจทย์ที่ซับซ้อนขึ้นสำหรับฝึกคิดเชิงโครงสร้าง
+
+- [RPGCharacterandEquipmentSystem.c](Special%20Test/RPGCharacterandEquipmentSystem.c)
+- [tourney_server.c](Special%20Test/tourney_server.c)
+
+### 5. System Calls & File I/O
+โปรแกรมฝึกการใช้ระบบเรียกคำสั่งและการอ่าน-เขียนไฟล์
+
+- [example.c](System%20Calls%20&%20File%20IO/example.c)
+- [example1.c](System%20Calls%20&%20File%20IO/example1.c)
+- [server_simulator.c](System%20Calls%20&%20File%20IO/server_simulator.c)
+- [set_lvl.c](System%20Calls%20&%20File%20IO/set_lvl.c)
+- [taxCalculationEngine_Export_Report.c](System%20Calls%20&%20File%20IO/taxCalculationEngine_Export_Report.c)
 
 ## 🛠️ วิธีการรันโปรแกรม
 
@@ -37,9 +75,5 @@
 ## ✨ จุดประสงค์ของโฟลเดอร์นี้
 
 - ฝึกเขียนภาษา C แบบง่าย ๆ
+- แบ่งงานตามหัวข้อให้เข้าใจง่ายขึ้น
 - เก็บงานฝึกหัดและงานบ้านไว้ในที่เดียว
-- ใช้เป็นคลังตัวอย่างสำหรับทบทวนและเรียนรู้พื้นฐานการเขียนโปรแกรม
-
-## 📝 หมายเหตุ
-
-คำอธิบายข้างต้นตรวจสอบจากโค้ดจริงในแต่ละไฟล์แล้ว เพื่อให้ตรงกับสิ่งที่โปรแกรมทำจริงมากที่สุด
